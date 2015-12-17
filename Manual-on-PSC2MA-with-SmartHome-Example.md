@@ -12,8 +12,8 @@ Let’s open the application and create a new project to save the .psc file, her
 
 ### Step3:Generating Multi-Valued
 Before you transform your .psc file into Multi-Valued, the save operation is necessary (crtl +s or the save button on toolbar). Then you can choose the menu Transfer (T) on the menu bar and select the selection called ‘PSC to Multi-Valued’. Finally the results will be displayed in the Multi-Valued viewer, simultaneously the time of this process took show in the console viewer.
-![generating Multi-Valued](http://i12.tietuku.com/fbf60e0f83b91910.png)
+![generating Multi-Valued](http://i12.tietuku.com/0d60449df26062bd.png)
 
 ### Step4:Generating the AOP codes
 Finally, we will transform the Multi-Valued into our AOP codes. By the way, the given Multi-Valued is able to directly transfer to AOP codes rather than have to start from drawing the psc step by step. This operator is like the operator transforming psc to Multi-Valued. Choosing the menu Transfer (T) on the menu bar and select the selection called ‘MA to AOP’. The results will exhaust in console where ever display the time taken by geting Multi-Valued from PSC.
-![generating AOP](http://i12.tietuku.com/fbf60e0f83b91910.png)
+![generating AOP](http://i12.tietuku.com/77a8cd22e13864b6.png)
